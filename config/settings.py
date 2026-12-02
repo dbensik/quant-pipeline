@@ -2006,6 +2006,7 @@ NEWS_SEARCH_TERMS = {
     "COO": "Cooper Companies",  # 9/46 -> 50/50 (2026-10-25; "COOPER COMPANIES, INC." 1/48)
     "COST": "COSTCO WHOLESALE CORP",  # 10/49 -> 48/48
     "DE": "DEERE & CO",  # 0/48 -> 50/50
+    "DECK": "DECKERS OUTDOOR CORP",  # 25/50 -> 50/50 (2026-11-24)
     "DOW": "DOW INC",  # 16/50 -> 42/50
     "EQT": "EQT Corp",  # 23/50 -> 50/50
     "ESS": "ESSEX PROPERTY",  # empty -> 44/44
